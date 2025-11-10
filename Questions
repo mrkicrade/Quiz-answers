@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "text": "What is the capital city of France?",
+    "options": ["Berlin", "Madrid", "Paris", "Rome"],
+    "correctAnswer": "Paris",
+    "points": 10,
+    "category": "Geography"
+  },
+  {
+    "id": 2,
+    "text": "Which data type is NOT primitive in JavaScript?",
+    "options": ["String", "Boolean", "Object", "Number"],
+    "correctAnswer": "Object",
+    "points": 15,
+    "category": "Programming"
+  },
+  {
+    "id": 3,
+    "text": "Who wrote the play 'Romeo and Juliet'?",
+    "options": ["Charles Dickens", "William Shakespeare", "Jane Austen", "Mark Twain"],
+    "correctAnswer": "William Shakespeare",
+    "points": 10,
+    "category": "Literature"
+  },
+  {
+    "id": 4,
+    "text": "What is the chemical symbol for Gold?",
+    "options": ["Ag", "Au", "Gd", "Go"],
+    "correctAnswer": "Au",
+    "points": 10,
+    "category": "Science"
+  },
+  {
+    "id": 5,
+    "text": "In which year did the first man land on the Moon?",
+    "options": ["1965", "1969", "1971", "1975"],
+    "correctAnswer": "1969",
+    "points": 20,
+    "category": "History"
+  },
+  {
+    "id": 6,
+    "text": "Which method is used to add an element to the end of an array in JavaScript?",
+    "options": ["push()", "pop()", "shift()", "unshift()"],
+    "correctAnswer": "push()",
+    "points": 10,
+    "category": "Programming"
+  },
+  {
+    "id": 7,
+    "text": "What planet is known as the Red Planet?",
+    "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+    "correctAnswer": "Mars",
+    "points": 5,
+    "category": "Astronomy"
+  },
+  {
+    "id": 8,
+    "text": "What is the largest ocean on Earth?",
+    "options": ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"],
+    "correctAnswer": "Pacific Ocean",
+    "points": 10,
+    "category": "Geography"
+  },
+  {
+    "id": 9,
+    "text": "Which company developed the video game 'Minecraft'?",
+    "options": ["Mojang", "Epic Games", "Valve", "EA"],
+    "correctAnswer": "Mojang",
+    "points": 10,
+    "category": "Gaming"
+  },
+  {
+    "id": 10,
+    "text": "What is the value of π (pi) approximately?",
+    "options": ["2.14", "3.14", "4.13", "3.41"],
+    "correctAnswer": "3.14",
+    "points": 5,
+    "category": "Mathematics"
+  }
+]
